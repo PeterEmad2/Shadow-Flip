@@ -53,6 +53,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/OpticsPuzzle_Sandbox.unity
     guid: 64f2ae70b85b5bb43ae1853b52cc3a92
+  - enabled: 1
+    path: Assets/Scenes/Peter.unity
+    guid: a3df980727df3e649b0e13f47a930c7a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
